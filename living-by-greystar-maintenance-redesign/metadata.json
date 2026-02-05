@@ -1,0 +1,7 @@
+{
+  "name": "Living by Greystar Maintenance Redesign",
+  "description": "A UX redesign concept for the maintenance request and tracking workflow, focused on transparency, trust, and real-time feedback for residents.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
